@@ -1,0 +1,26 @@
+name: Activiteit voorstellen
+description: Voeg een idee toe aan een bestaande vakantie
+title: "Activiteitvoorstel: "
+body:
+  - type: input
+    id: vakantie
+    attributes:
+      label: Bij welke vakantie hoort dit?
+    validations:
+      required: true
+  - type: input
+    id: activiteit
+    attributes:
+      label: Naam van de activiteit
+    validations:
+      required: true
+  - type: input
+    id: datum
+    attributes:
+      label: Gewenste datum
+  - type: textarea
+    id: details
+    attributes:
+      label: Beschrijving en praktische informatie
+    validations:
+      required: true

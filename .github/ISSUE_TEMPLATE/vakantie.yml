@@ -1,0 +1,43 @@
+name: Vakantie voorstellen
+description: Stel een nieuwe familievakantie voor
+title: "Vakantievoorstel: "
+body:
+  - type: input
+    id: naam
+    attributes:
+      label: Naam van de vakantie
+      placeholder: Zomervakantie Italie
+    validations:
+      required: true
+  - type: input
+    id: bestemming
+    attributes:
+      label: Bestemming
+      placeholder: Gardameer
+    validations:
+      required: true
+  - type: input
+    id: data
+    attributes:
+      label: Reisdata
+      placeholder: 2027-07-10 t/m 2027-07-24
+  - type: dropdown
+    id: vervoer
+    attributes:
+      label: Vervoer
+      options:
+        - Nog onbekend
+        - Auto
+        - Vliegtuig
+        - Trein
+        - Anders
+  - type: textarea
+    id: plannen
+    attributes:
+      label: Plannen en activiteiten
+      placeholder: Wat willen we gaan doen?
+  - type: textarea
+    id: opmerkingen
+    attributes:
+      label: Overige opmerkingen
+      description: Geen gevoelige persoonlijke gegevens of boekingscodes plaatsen.
